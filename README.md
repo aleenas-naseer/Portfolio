@@ -26,7 +26,7 @@ This portfolio website presents my:
 - Clean and simple design
 
 ## Live Website
-[Visit My Portfolio](https://github.com/aleenas-naseer/Portfolio)
+[Visit My Portfolio](https://aleenas-naseer.github.io/Portfolio/)
 
 ## Repository
 This project was created as part of my web development learning and portfolio assignment.
